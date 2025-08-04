@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Darshan 👋
 
-<!--
-**Darsht26/Darsht26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Graduation in BCA (Science) 🖥️ Aspiring Cloud & DevOps Engineer  
+🚀 Passionate about Automation, Linux, and Cloud Infrastructure
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- 🌐 Cloud: AWS (EC2, S3, IAM, Lambda)
+- ⚙️ DevOps: Git, Docker, Jenkins, CI/CD Pipelines
+- 💻 Programming: Python, Bash, HTML/CSS
+- 🐧 OS: Linux (Ubuntu, CentOS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 GitHub Stats
+![Darshan's GitHub stats](https://github-readme-stats.vercel.app/api?username=DarshanThakare&show_icons=true&theme=radical)
+
+## 📫 Connect with me:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://linkedin.com/in/your-profile)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-informational)](https://your-portfolio.com)
+
+> “Continuous improvement is better than delayed perfection.” – Mark Twain
